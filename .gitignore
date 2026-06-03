@@ -1,0 +1,27 @@
+# Build outputs
+sudoku-app/android/app/build/
+sudoku-app/android/.gradle/
+sudoku-app/android/build/
+sudoku-app/android/captures/
+sudoku-app/android/local.properties
+
+# Node
+sudoku-app/node_modules/
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*~
+
+# Temp scripts
+*.py
+!version-scripts/
